@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forever ❤️</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="surprise-page">
+
+    <audio autoplay loop>
+        <source src="../music/love-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="glass-card">
+
+        <h1 style="font-size:42px;">
+    One Last Surprise 🎁
+</h1>
+
+        <img src="../images/our-photo.jpg" class="love-photo">
+
+        <p class="surprise-text">
+
+    From the day you came into my life,
+    everything became brighter.
+
+    <br><br>
+
+    Thank you for every smile,
+    every laugh,
+    every memory,
+    and every moment.
+
+    <br><br>
+
+    I don't know what the future holds,
+    but I know one thing...
+
+    <br><br>
+
+    I want you beside me in every chapter of my life. ❤️
+
+    <br><br>
+
+    <b>Forever Starts With Us. ✨</b>
+
+</p>
+
+        <button onclick="showLove()">
+            Click One Last Time ❤️
+        </button>
+
+        <h2 id="finalMessage"
+style="
+display:none;
+margin-top:20px;
+font-size:32px;
+color:#ff8ec7;
+text-shadow:
+0 0 8px hotpink,
+0 0 20px deeppink,
+0 0 35px pink;
+animation:fadeIn 2s ease;
+">
+✨ I LOVE YOU FOREVER ❤️ ✨
+</h2>
+
+    </div>
+
+    <script>
+
+function showLove(){
+
+    document.getElementById("finalMessage").style.display="block";
+
+    for(let i=0;i<80;i++){
+
+        let heart=document.createElement("div");
+
+        heart.innerHTML="❤️";
+
+        heart.className="blast-heart";
+
+        heart.style.left="50%";
+        heart.style.top="50%";
+
+        let x=(Math.random()-0.5)*800;
+        let y=(Math.random()-0.5)*800;
+
+        heart.style.setProperty("--x",x+"px");
+        heart.style.setProperty("--y",y+"px");
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },3000);
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
